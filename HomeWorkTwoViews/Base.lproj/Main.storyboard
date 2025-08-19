@@ -23,22 +23,19 @@
                             <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="htc-5W-yc1">
                                 <rect key="frame" x="16" y="138" width="361" height="301"/>
                                 <color key="backgroundColor" systemColor="systemGreenColor"/>
-                                <constraints>
-                                    <constraint firstAttribute="height" constant="301" id="NLq-VM-XeE"/>
-                                </constraints>
                             </view>
                         </subviews>
                         <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
                         <color key="backgroundColor" systemColor="systemBackgroundColor"/>
                         <constraints>
-                            <constraint firstItem="R37-Nl-8r5" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="16" id="6PD-Xe-Xvm"/>
-                            <constraint firstItem="htc-5W-yc1" firstAttribute="top" secondItem="6Tk-OE-BBY" secondAttribute="top" constant="20" id="7cn-Aj-nKq"/>
-                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="htc-5W-yc1" secondAttribute="trailing" constant="16" id="8bp-MH-boh"/>
-                            <constraint firstItem="R37-Nl-8r5" firstAttribute="bottom" secondItem="6Tk-OE-BBY" secondAttribute="bottom" constant="-20" id="JwM-05-P4Q"/>
-                            <constraint firstItem="R37-Nl-8r5" firstAttribute="top" secondItem="htc-5W-yc1" secondAttribute="bottom" constant="20" id="aUr-RK-KR8"/>
-                            <constraint firstItem="R37-Nl-8r5" firstAttribute="height" secondItem="htc-5W-yc1" secondAttribute="height" multiplier="1.01329" id="adN-JW-pi7"/>
-                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="R37-Nl-8r5" secondAttribute="trailing" constant="16" id="eUr-e3-lbx"/>
-                            <constraint firstItem="htc-5W-yc1" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="16" id="u03-i1-Hbq"/>
+                            <constraint firstItem="R37-Nl-8r5" firstAttribute="height" secondItem="htc-5W-yc1" secondAttribute="height" multiplier="1.01329" id="39r-1x-3mO"/>
+                            <constraint firstItem="R37-Nl-8r5" firstAttribute="top" secondItem="htc-5W-yc1" secondAttribute="bottom" constant="20" id="Egx-iZ-mdb"/>
+                            <constraint firstItem="htc-5W-yc1" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="16" id="I1m-Pl-K8V"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="bottom" secondItem="R37-Nl-8r5" secondAttribute="bottom" constant="20" id="MCA-Gz-5xw"/>
+                            <constraint firstItem="htc-5W-yc1" firstAttribute="top" secondItem="6Tk-OE-BBY" secondAttribute="top" constant="20" id="OXL-EV-92P"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="R37-Nl-8r5" secondAttribute="trailing" constant="16" id="PXv-J6-3F6"/>
+                            <constraint firstItem="R37-Nl-8r5" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="16" id="SJd-xB-f2f"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="htc-5W-yc1" secondAttribute="trailing" constant="16" id="W5C-uS-YV9"/>
                         </constraints>
                     </view>
                 </viewController>
